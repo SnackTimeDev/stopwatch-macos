@@ -12,6 +12,7 @@ Requires macOS 14+ and Command Line Tools (no Xcode needed).
 ```sh
 make test   # run core stopwatch tests
 make app    # build build/Stopwatch.app (ad-hoc signed)
+make dmg    # build build/Stopwatch-<version>.dmg for distribution
 make run    # build and launch a new Stopwatch Instance (repeat for more)
 ```
 
