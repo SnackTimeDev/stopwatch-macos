@@ -1,2 +1,24 @@
 # stopwatch-macos
-Stopwatch for macOS
+
+A dead simple stopwatch for the macOS menu bar. Each running copy of the app is an independent Stopwatch Instance with its own Menu Bar Item showing `HH:MM:SS`.
+
+## Build and run
+
+Requires macOS 14+ and Command Line Tools (no Xcode needed).
+
+```sh
+make test   # run core stopwatch tests
+make app    # build build/Stopwatch.app (ad-hoc signed)
+make run    # build and launch a new Stopwatch Instance (repeat for more)
+```
+
+## Use
+
+- **Click the time**: start, pause, or resume.
+- **Right-click the time**: open the menu with `Reset`, `New Stopwatch`, and `Quit Stopwatch`.
+- **New Stopwatch**: launches another independent instance with its own Menu Bar Item. Opening `Stopwatch.app` again from Finder (or running `open -n build/Stopwatch.app`) does the same.
+- State is not persisted; each instance starts stopped at `00:00:00`.
+
+## Design docs
+
+- [GLOSSARY.md](GLOSSARY.md)

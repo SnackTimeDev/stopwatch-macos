@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+  <clipPath id="sq"><rect x="0" y="0" width="1024" height="1024" rx="232"/></clipPath>
+  
+    <linearGradient id="c_bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#FBF8F0"/><stop offset="1" stop-color="#E7E0D0"/>
+    </linearGradient>
+    <radialGradient id="c_face" cx="0.42" cy="0.34" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EFE9DA"/>
+    </radialGradient>
+    <linearGradient id="c_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D9D2C2"/><stop offset="0.5" stop-color="#B3AB98"/><stop offset="1" stop-color="#8F8775"/>
+    </linearGradient>
+    <radialGradient id="c_bezel" cx="0.35" cy="0.25" r="0.9">
+      <stop offset="0" stop-color="#3A3D45"/><stop offset="1" stop-color="#121317"/>
+    </radialGradient>
+    
+</defs>
+<g clip-path="url(#sq)">
+
+    <rect width="1024" height="1024" fill="url(#c_bg)"/>
+    <rect x="26" y="26" width="972" height="972" rx="206" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="6"/>
+    <!-- crown + pushers -->
+    <g>
+      <rect x="476" y="104" width="72" height="86" rx="20" fill="url(#c_metal)"/>
+      <rect x="476" y="104" width="72" height="86" rx="20" fill="none" stroke="#8F8775" stroke-opacity="0.6" stroke-width="4"/>
+      <g stroke="#8F8775" stroke-opacity="0.7" stroke-width="5">
+        <line x1="486" y1="122" x2="538" y2="122"/><line x1="486" y1="140" x2="538" y2="140"/>
+        <line x1="486" y1="158" x2="538" y2="158"/><line x1="486" y1="176" x2="538" y2="176"/>
+      </g>
+      <g transform="rotate(-42 512 566)">
+        <rect x="474" y="146" width="76" height="66" rx="18" fill="url(#c_metal)" stroke="#8F8775" stroke-opacity="0.5" stroke-width="4"/>
+      </g>
+      <g transform="rotate(42 512 566)">
+        <rect x="474" y="146" width="76" height="66" rx="18" fill="url(#c_metal)" stroke="#8F8775" stroke-opacity="0.5" stroke-width="4"/>
+      </g>
+    </g>
+    <!-- case shadow + bezel -->
+    <ellipse cx="512" cy="592" rx="330" ry="330" fill="#000" opacity="0.10"/>
+    <circle cx="512" cy="566" r="326" fill="url(#c_bezel)"/>
+    <circle cx="512" cy="566" r="326" fill="none" stroke="#5A5D66" stroke-width="5" opacity="0.8"/>
+    <circle cx="512" cy="566" r="286" fill="url(#c_face)"/>
+    <circle cx="512" cy="566" r="286" fill="none" stroke="#0C0D10" stroke-width="10"/>
+    <line x1="512.0" y1="366.0" x2="512.0" y2="298.0" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="612.0" y1="392.8" x2="646.0" y2="333.9" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="685.2" y1="466.0" x2="744.1" y2="432.0" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="712.0" y1="566.0" x2="780.0" y2="566.0" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="685.2" y1="666.0" x2="744.1" y2="700.0" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="612.0" y1="739.2" x2="646.0" y2="798.1" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="512.0" y1="766.0" x2="512.0" y2="834.0" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="412.0" y1="739.2" x2="378.0" y2="798.1" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="338.8" y1="666.0" x2="279.9" y2="700.0" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="312.0" y1="566.0" x2="244.0" y2="566.0" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="338.8" y1="466.0" x2="279.9" y2="432.0" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/><line x1="412.0" y1="392.8" x2="378.0" y2="333.9" stroke="#181A1F" stroke-width="20" stroke-linecap="round"/>
+    
+    <!-- second hand -->
+    <line x1="474.2" y1="536.4" x2="674.3" y2="692.8" stroke="#E23B3B" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="674.3" cy="692.8" r="18" fill="#E23B3B"/>
+    <circle cx="512" cy="566" r="25" fill="#1B1D22"/>
+    <circle cx="512" cy="566" r="10" fill="#E23B3B"/>
+    
+</g>
+</svg>
