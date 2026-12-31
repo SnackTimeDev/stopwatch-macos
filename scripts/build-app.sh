@@ -3,8 +3,8 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-swift build -c release --product Stopwatch
-BIN_DIR="$(swift build -c release --show-bin-path)"
+swift build -c release --product Stopwatch --arch arm64 --arch x86_64
+BIN_DIR="$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)"
 
 APP_DIR="build/Stopwatch.app"
 rm -rf "$APP_DIR"
