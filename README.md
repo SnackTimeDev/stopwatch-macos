@@ -2,6 +2,9 @@
 
 A dead simple stopwatch for the macOS menu bar. Each running copy of the app is an independent Stopwatch Instance with its own Menu Bar Item showing `HH:MM:SS`.
 
+<img width="534" height="133" alt="image" src="https://github.com/user-attachments/assets/921e7e8e-7ae8-4c51-ae39-a6dfdc38d0a3" />
+
+
 ## Build and run
 
 Requires macOS 14+ and Command Line Tools (no Xcode needed).
