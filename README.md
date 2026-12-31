@@ -2,7 +2,7 @@
 <img width="128" height="128" alt="01-chrono-classic-128" src="https://github.com/user-attachments/assets/04f84f67-ea45-4835-bee1-4ba9efe8e053" />
 </p>
 
-# Stopwatch.app for macOS
+# Stopwatch.app for macOS (x86_64 arm64)
 
 A dead simple stopwatch for the macOS menu bar. Each running copy of the app is an independent Stopwatch Instance with its own Menu Bar Item showing `HH:MM:SS`.
 
