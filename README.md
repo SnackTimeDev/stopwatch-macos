@@ -8,6 +8,9 @@ A dead simple stopwatch for the macOS menu bar. Each running copy of the app is 
 
 <img width="534" height="133" alt="image" src="https://github.com/user-attachments/assets/921e7e8e-7ae8-4c51-ae39-a6dfdc38d0a3" />
 
+## Download
+
+Download the latest version from [Releases](https://github.com/SnackTimeDev/stopwatch-macos/releases)
 
 ## Build and run
 
