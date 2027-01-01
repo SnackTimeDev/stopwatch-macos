@@ -30,6 +30,10 @@ make run    # build and launch a new Stopwatch Instance (repeat for more)
 - **New Stopwatch**: launches another independent instance with its own Menu Bar Item. Opening `Stopwatch.app` again from Finder (or running `open -n build/Stopwatch.app`) does the same.
 - State is not persisted; each instance starts stopped at `00:00:00`.
 
+## AI disclosure
+
+Yes.
+
 ## Design docs
 
 - [GLOSSARY.md](GLOSSARY.md)
